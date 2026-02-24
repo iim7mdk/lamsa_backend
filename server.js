@@ -6,7 +6,7 @@ import dotenv from "dotenv";
 dotenv.config();
 
 const app = express();
-app.use(cors());
+app.use(cors({ origin: true }));
 app.use(express.json());
 
 console.log("IMAGEKIT_PUBLIC_KEY exists?", !!process.env.IMAGEKIT_PUBLIC_KEY);
