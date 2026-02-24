@@ -9,6 +9,10 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
+console.log("IMAGEKIT_PUBLIC_KEY exists?", !!process.env.IMAGEKIT_PUBLIC_KEY);
+console.log("IMAGEKIT_PRIVATE_KEY exists?", !!process.env.IMAGEKIT_PRIVATE_KEY);
+console.log("IMAGEKIT_URL_ENDPOINT exists?", !!process.env.IMAGEKIT_URL_ENDPOINT);
+
 const imagekit = new ImageKit({
     publicKey: process.env.IMAGEKIT_PUBLIC_KEY,
     privateKey: process.env.IMAGEKIT_PRIVATE_KEY,
